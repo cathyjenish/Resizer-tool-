@@ -23,33 +23,26 @@ An interactive GUI-based Image Resizer Tool that allows users to batch resize an
 
 
 
-## Installation
-
-1. Install Python 3.6 or higher
-2. Install required dependencies:
-```bash
-pip install -r requirements.txt
-```
 
 ## Usage
 
 ### GUI Version
 ```bash
-python enhanced_resizer.py
+python3 enhanced_resizer.py
 ```
 
 ### Command Line Version
 ```bash
 # Basic usage
-python batch_resizer.py --input ./input_folder --output ./output_folder --width 800 --height 600
+python3 batch_resizer.py --input ./input_folder --output ./output_folder --width 800 --height 600
 
 # Advanced usage
-python batch_resizer.py --input ./input_folder --output ./output_folder --width 1200 --height 800 --format PNG --quality 95 --no-aspect
+python3 batch_resizer.py --input ./input_folder --output ./output_folder --width 1200 --height 800 --format PNG --quality 95 --no-aspect
 ```
 
 ### Simple GUI Version
 ```bash
-python resizer_app.py
+python3 resizer_app.py
 ```
 
 ## Supported Formats
@@ -86,13 +79,13 @@ task-7/
 ### Command Line Usage
 ```bash
 # Resize all images to 800x600 maintaining aspect ratio
-python batch_resizer.py --input ./input_folder --output ./output_folder --width 800 --height 600
+python3 batch_resizer.py --input ./input_folder --output ./output_folder --width 800 --height 600
 
 # Resize to exact dimensions with PNG format
-python batch_resizer.py --input ./input_folder --output ./output_folder --width 1024 --height 768 --format PNG --no-aspect
+python3 batch_resizer.py --input ./input_folder --output ./output_folder --width 1024 --height 768 --format PNG --no-aspect
 
 # High quality JPEG output
-python batch_resizer.py --input ./input_folder --output ./output_folder --width 1920 --height 1080 --format JPEG --quality 95
+python3 batch_resizer.py --input ./input_folder --output ./output_folder --width 1920 --height 1080 --format JPEG --quality 95
 ```
 
 ## Tips
